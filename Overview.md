@@ -24,16 +24,12 @@ Make sure cmake is installed (sudo apt-get install cmake, brew install cmake, or
 Go into the directory that Bullet Physics source code is extracted. In a terminal type:
 
 ```
-#!termina
 ./build_cmake_pybullet_double.sh
-
 ```
 This script will invoke cmake and build in the build_cmake directory. You can find pybullet in Bullet/examples/pybullet. The BulletExampleBrowser binary will be in Bullet/examples/ExampleBrowser.
 
 Then we build Bullet using premake. There are premake executables in the build3 folder. Depending on your system (Linux 32bit, 64bit or Mac OSX) use one of the following lines Using premake:
 ```
-#!termina
-
 cd build3
 ./premake4_linux gmake --double
 ./premake4_linux64 gmake --double
@@ -42,7 +38,6 @@ cd build3
 
 Then in the same directory type:
 ```
-#!termina
 cd gmake
 make
 ```
