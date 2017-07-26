@@ -49,4 +49,4 @@ make
 
 Note that on Linux, you need to use cmake to build pybullet, since the compiler has issues of mixing shared and static libraries.
 
-### After the compilation the compiled files (witn .a extension) from both the original Bullet Physics library and OpenGL helper library and ExampleBrowser helper classes would be in the BulletPhysicsDirectory/bin. There will also be executable files for ExampleBrowser in the same library as well. ###
+### After the compilation the compiled files (with .a extension) from both the original Bullet Physics library and OpenGL helper library and ExampleBrowser helper classes would be in the BulletPhysicsDirectory/bin. There will also be executable files for ExampleBrowser in the same library as well. ###
