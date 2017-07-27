@@ -54,7 +54,7 @@ There are some primitive collision shapes that have specialized collision algori
 * **btConvexTriangleMeshShape**: good for creating arbitrary shape dynamic objects
 * **btBvhTriangleMeshShape**: A static mesh that is comprised of arbitrary triangles. These can have many triangles and still be fast because of the internal hierarchal implementation. Don't be afraid to batch static scenery geometry together to reduce the work in the Broadphase. Building the initial tree can take some time. If this becomes a problem the tree can be serialised to disk in advance and loaded quickly with btOptimizedBvh::deSerializeInPlace, see Demos/ConcaveDemo/ConcavePhysicsDemo.cpp
 * **btHeightfieldTerrainShape**: A static mesh that is optimised for and described by the surface of a height map.
-* **btStaticPlaneShape**: A static plane that is solid to infinity on one side. Several of these can be used to confine a convex space in a manner that completely prevents tunneling to the outside. The plane itself is specified with a normal and distance as is standard in mathematics.
+* **btStaticPlaneShape**: A static plane that is solid to infinity on one side. In other words, this means that the dynamic rigid bodies can only exist in one side of the static planes and the planes are not symmetric on both sides. Several of these can be used to confine a convex space in a manner that completely prevents tunneling to the outside. The plane itself is specified with a normal and distance as is standard in mathematics.
 
 # Selective Collision:
 Bullet provides two easy ways to ensure that only certain objects collide with each other: **masks**, and **nearcallbacks**. Mask-based collision selection performs better and a lot simpler to use.
