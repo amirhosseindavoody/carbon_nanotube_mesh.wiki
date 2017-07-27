@@ -9,7 +9,7 @@ I am using bullet physics v.3 and the example files included with it.
 ```c++
     #include "BasicExample.h"
 ```
-and change the following line
+5. Change the following line in **main_opengl_single_example.cpp**
 ```c++
     example = StandaloneExampleCreateFunc(options);
 ```
@@ -18,7 +18,9 @@ to
     example = BasicExampleCreateFunc(options);
 ```
 
-5. Now, we are ready to compile the project and link Bullet to our custom project. I used the following lines in a make file
+6. Make sure to correct the address for include files such as **CommonExampleInterface.h**, **CommonGUIHelperInterface.h**, **SimpleOpenGL3App.h**, and **OpenGLGuiHelper.h**.
+
+7. Now, we are ready to compile the project and link Bullet to our custom project. I used the following lines in a make file
 
 ``` make
 CC=g++
