@@ -63,8 +63,6 @@ Bullet provides two easy ways to ensure that only certain objects collide with e
 assume that you have 4 types of collision in your application, then you write a piece of code like this
 
 ```
-#!c++
-
 #define BIT(x) (1<<(x))
 enum collisiontypes {
     COL_NOTHING = 0, //<Collide with nothing
