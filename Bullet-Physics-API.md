@@ -8,3 +8,4 @@
 # Manipulate rigid bodies
 
 * void btRigidBody::**setMassProps**(btScalar mass, const btVector3& inertia): changes the mass and inertia properties of an already existing rigid body.
+* void btCollisionObject::**setActivationState**(int newState): This command sets the activation state of an object. When an object is deactivated its collision state is not updated anymore. However, it is allowed to move. So make sure to turn it off for object that are not moving very much.
