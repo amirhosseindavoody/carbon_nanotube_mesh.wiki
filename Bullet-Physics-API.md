@@ -4,3 +4,7 @@
 * void btTransform::**setIdentity**(): set a transform to identity.
 
 * void btTransform::**setOrigin** (const btVector3 &origin): set the translation element in the transform
+
+# Manipulate rigid bodies
+
+* void btRigidBody::**setMassProps**(btScalar mass, const btVector3& inertia): changes the mass and inertia properties of an already existing rigid body.
