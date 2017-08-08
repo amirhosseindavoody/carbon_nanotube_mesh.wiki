@@ -18,6 +18,11 @@ The following directories and files exist in the repository:
 # Requirements
 OpenGL library needs to be installed in the operating system in order to compile the Bullet Physics library and visualize the result of the simulation.
 
+In ubuntu 16.04, I used the following commands:
+```terminal
+sudo apt-get install freeglut3-dev
+```
+
 # Compiling Bullet Physics
 Make sure cmake is installed (sudo apt-get install cmake, brew install cmake, or https://cmake.org)
 
