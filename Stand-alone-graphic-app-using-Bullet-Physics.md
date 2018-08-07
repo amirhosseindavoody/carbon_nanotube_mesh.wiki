@@ -1,15 +1,15 @@
-# Bullet Physics Version:
+## Bullet Physics Version:
 I am using bullet physics v.3 and the example files included with it as a starting point.
 
-# Steps:
+## Steps:
 1. Compile Bullet Physics using the instructions in the software page or provided in Overview page of this wiki.
-2. Take the example file **main_opengl_single_example.cpp** from the directory **BulletHome/examples/StandaloneMain** and put it in your custom project folder say **MyProject**.
-3. Take one of the example files from another example directory. Here I take **BasicExample.cpp** and **BasicExample.h** from directory **BulletHome/examples/BasicDemo**. Now put it in **MyProject** directory.
-4. In **main_opengl_single_example.cpp** add the following line in the include section:
+2. Take the example file `main_opengl_single_example.cpp` from the directory `BulletHome/examples/StandaloneMain` and put it in your custom project folder say `MyProject`.
+3. Take one of the example files from another example directory. Here I take `BasicExample.cpp` and `BasicExample.h` from directory `BulletHome/examples/BasicDemo`. Now put it in `MyProject` directory.
+4. In `main_opengl_single_example.cpp` add the following line in the include section:
 ```c++
     #include "BasicExample.h"
 ```
-5. Change the following line in **main_opengl_single_example.cpp**
+5. Change the following line in `main_opengl_single_example.cpp`
 ```c++
     example = StandaloneExampleCreateFunc(options);
 ```
@@ -18,7 +18,7 @@ to
     example = BasicExampleCreateFunc(options);
 ```
 
-6. Make sure to correct the address for include files such as **CommonExampleInterface.h**, **CommonGUIHelperInterface.h**, **SimpleOpenGL3App.h**, and **OpenGLGuiHelper.h**.
+6. Make sure to correct the address for include files such as `CommonExampleInterface.h`, `CommonGUIHelperInterface.h`, `SimpleOpenGL3App.h`, and `OpenGLGuiHelper.h`.
 
 7. Now, we are ready to compile the project and link Bullet to our custom project. I used the following lines in a make file
 

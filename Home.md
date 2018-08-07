@@ -9,21 +9,21 @@ I use the ubuntu operating system and use Makefiles for compiling the software. 
 
 The following directories and files exist in the repository:
 
-* **bullet3-master.zip**: this is the source of BulletPhysics library. It needs to be extracted and compiled in the Home folder of the user.
+* `bullet3-master.zip`: this is the source of BulletPhysics library. It needs to be extracted and compiled in the Home folder of the user.
 
-* **src directory**: this folder contains the custom source files that sets up the physical simulation setup, i.e. creating a bunch of noodles (CNTs) that will fall into a bowl (container) and form the film.
+* `src` directory: this folder contains the custom source files that sets up the physical simulation setup, i.e. creating a bunch of noodles (CNTs) that will fall into a bowl (container) and form the film.
 
-* The **main.cpp** file in src directory is a modified copy of main_opengl_single_example.cpp in bullet3-master/examples/StandAloneMain directory.
+* The `main.cpp` file in src directory is a modified copy of main_opengl_single_example.cpp in bullet3-master/examples/StandAloneMain directory.
 
 # Requirements
-**OpenGL library** needs to be installed in the operating system in order to compile the Bullet Physics library and visualize the result of the simulation.
+`OpenGL library` needs to be installed in the operating system in order to compile the Bullet Physics library and visualize the result of the simulation.
 
 In ubuntu 16.04, I used the following commands:
 ```terminal
 sudo apt-get install freeglut3-dev
 ```
 
-Make sure **cmake** (https://cmake.org) is installed
+Make sure `cmake` (https://cmake.org) is installed
 ```terminal
 sudo apt-get install cmake
 ```
